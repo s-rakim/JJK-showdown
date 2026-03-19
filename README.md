@@ -1,4 +1,4 @@
-help needed, my code is full of bugs. its a fan made live action game for jjk. witt 9 modes, 50 charachters and an unlockable dabura and older yuji.
+help needed,my project is a fan concept live action game for jjk. with 9 modes, 50 charachters and an unlockable dabura and older yuji.
 What Is This?
 This is a Unity C# fighting game called "JJK Showdown" — a fan-made game based on the Jujutsu Kaisen manga/anime. It's a 2.5D/3D arena fighter with a 51-character roster, 9 game modes, a story mode, arcade ladder, domain expansion mechanics, and an unlockable epilogue. Here's each file explained:
 
